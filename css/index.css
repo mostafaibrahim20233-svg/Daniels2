@@ -1,0 +1,268 @@
+/* start Multiple */
+.main-bg {
+    background-color: #f7f7f7;
+}
+
+.bg-gray {
+    background-color: #5B5B5B;
+}
+
+.round-icon {
+    background-color: #f4f4f4;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.but-d-hov:hover {
+    color: black;
+    background-color: white;
+}
+
+.but-w-hov:hover {
+    color: white;
+    background-color: black;
+}
+
+.but-w-hov {
+    transition: all 0.5s;
+}
+
+.but-d-hov {
+    transition: all 0.5s;
+}
+
+.section-info h3 {
+    z-index: 5;
+}
+
+.section-info h3::before {
+    content: "";
+    background-image: url(./../images/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+    bottom: -10px;
+    width: 100%;
+    height: 30px;
+    left: 0;
+    z-index: -1;
+}
+/* end Multiple */
+/* ========================================> */
+/* start nav */
+.navbar {
+    z-index: 1000000000000000;
+    box-shadow: 0px 30px 50px rgba(0, 0, 0, 0.3);
+}
+
+.navbar-nav .nav-item .active::after {
+    width: 95%;
+}
+
+.navbar-nav .nav-item a::after {
+    content: "";
+    width: 0;
+    height: 2px;
+    background-color: #fff;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: all 0.5s;
+}
+
+/* end nav */
+/* -===================================> */
+/* home */
+.home {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(./../images/bg.jpg);
+    background-position: center center;
+    background-size: cover;
+}
+
+.home .home-icon i {
+    width: 40px;
+    height: 40px;
+    background-color: rgb(0, 0, 0, 0.8);
+}
+
+/* end home */
+/* ===========================> */
+/* start about */
+.about-skills .progress {
+    height: 25px;
+    box-shadow: 0px 2px 7px rgba(0, 0, 0, 0.15) inset;
+}
+
+.about-img {
+    content: "";
+    background-image: url(./../images/dots.png);
+    background-repeat: repeat;
+    position: absolute;
+}
+
+/* end about*/
+/* ==============================> */
+/* sevice */
+.services .ser-item {
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 30px -8px;
+}
+
+.services .ser-item .ser-icon {
+    transition: all 0.5s;
+}
+
+.services .ser-item:hover .ser-icon {
+    background-color: black;
+    color: white;
+}
+
+/* end services */
+/* ======================================> */
+/* start portfolio */
+.overlay-port {
+    position: absolute;
+    left: 5px;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+    background-color: rgba(255, 255, 255, 0.9);
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.port-icon {
+    transition: all 0.5s;
+}
+
+.port-item:hover .overlay-port {
+    opacity: 1;
+}
+
+.port-item:hover .port-icon {
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.port-icon i {
+    width: 30px;
+    height: 30px;
+    background-color: black;
+}
+
+
+
+.nav-item .mybtn.active {
+    border: 0;
+    background-color: transparent;
+}
+
+.nav-item .active ::before {
+    width: 95%;
+}
+
+.nav-item span::before {
+    content: "";
+    width: 0;
+    height: 3px;
+    background-color: #111;
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    z-index: -1;
+    margin-bottom: -3px;
+    transition: all 0.5s;
+}
+
+/* end port */
+/* ================================> */
+/* start slide */
+.carousel-item img {
+    width: 100px;
+    height: 100px;
+}
+
+.slide .btn-slide {
+    width: 10px;
+    height: 10px;
+    background-color: #5B5B5B;
+}
+
+/* end slide */
+/* =================================> */
+/* start team */
+.team .overlay-team {
+    left: 5px;
+    top: 5px;
+    bottom: 5px;
+    right: 5px;
+    opacity: 0;
+    transition: all 0.5s;
+}
+
+.team-area {
+    overflow: hidden;
+}
+
+.team-area img {
+    transition: all 0.5s;
+}
+
+.team:hover .overlay-team {
+    transform: rotatey(180deg);
+    opacity: 0.9;
+    left: 5px;
+    top: 5px;
+    bottom: 5px;
+    right: 5px;
+}
+
+.team-link {
+    transition: all 0.5s;
+}
+
+.team:hover .team-link {
+    transform: rotatey(180deg);
+}
+
+.team-area:hover {
+    cursor: pointer;
+}
+
+.team-area:hover img {
+    scale: 1.2;
+}
+
+.team .overlay-team i {
+    background-color: black;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    color: white;
+    border: 1px solid black;
+    transition: all 0.5s;
+}
+
+.team .overlay-team i:hover {
+    background-color: white;
+    color: black;
+}
+
+/* end team */
+/* ================================> */
+/* start contact */
+.cont-icon {
+    transition: all 0.5s;
+}
+
+.contact-item:hover .cont-icon {
+    background-color: black;
+    color: white;
+}
+
+.contact-form {
+    width: 85%;
+}
+
+.form {
+    outline: none;
+}
